@@ -25,7 +25,7 @@
             aria-label="Close Menu"
           ></label>
           <!-- Header Menu -->
-          <div class="header-menu">
+          <nav class="header-menu">
             <label for="sidebar-toggle" class="close-menu">
               <i class="fa-solid fa-xmark"></i>
               <input type="checkbox" hidden />
@@ -34,40 +34,103 @@
               <li>
                 <a href="./index.html">
                   <span>Home</span>
-                  <i class="fa-solid fa-angle-up"></i>
-                  <i class="fa-solid fa-angle-down"></i>
+                  <i
+                    class="fa-solid fa-angle-up menu-arrow"
+                    aria-hidden="true"
+                  ></i>
                 </a>
               </li>
               <li>
                 <a href="./about.html">
                   <span>About</span>
-                  <i class="fa-solid fa-angle-up"></i>
-                  <i class="fa-solid fa-angle-down"></i>
+                  <i
+                    class="fa-solid fa-angle-up menu-arrow"
+                    aria-hidden="true"
+                  ></i>
                 </a>
               </li>
-              <li>
+              <li class="has-submenu">
                 <a href="./practice.html">
                   <span>Practice Areas</span>
-                  <i class="fa-solid fa-angle-up"></i>
-                  <i class="fa-solid fa-angle-down"></i>
+                  <i
+                    class="fa-solid fa-angle-up menu-arrow"
+                    aria-hidden="true"
+                  ></i>
                 </a>
+
+                <ul class="submenu">
+                  <li>
+                    <a href="./practice.html#divorce">
+                      <span>Divorce</span>
+                      <i
+                        class="fa-solid fa-angle-right menu-arrow"
+                        aria-hidden="true"
+                      ></i
+                    ></a>
+                  </li>
+                  <li>
+                    <a href="./practice.html#personal-injury"
+                      ><span>Personal Injury</span
+                      ><i
+                        class="fa-solid fa-angle-right menu-arrow"
+                        aria-hidden="true"
+                      ></i
+                    ></a>
+                  </li>
+                  <li>
+                    <a href="./practice.html#employment"
+                      ><span>Employment</span
+                      ><i
+                        class="fa-solid fa-angle-right menu-arrow"
+                        aria-hidden="true"
+                      ></i
+                    ></a>
+                  </li>
+                  <li>
+                    <a href="./practice.html#immigration"
+                      ><span>Immigration</span
+                      ><i
+                        class="fa-solid fa-angle-right menu-arrow"
+                        aria-hidden="true"
+                      ></i
+                    ></a>
+                  </li>
+                  <li>
+                    <a href="./practice.html#family"
+                      ><span>Family</span
+                      ><i
+                        class="fa-solid fa-angle-right menu-arrow"
+                        aria-hidden="true"
+                      ></i
+                    ></a>
+                  </li>
+                  <li>
+                    <a href="./practice.html#property"
+                      ><span>Property</span
+                      ><i
+                        class="fa-solid fa-angle-right menu-arrow"
+                        aria-hidden="true"
+                      ></i
+                    ></a>
+                  </li>
+                </ul>
               </li>
               <li>
                 <a href="./contact.html">
                   <span>Attorneys</span>
-                  <i class="fa-solid fa-angle-up"></i>
-                  <i class="fa-solid fa-angle-down"></i>
                 </a>
               </li>
               <li>
                 <a href="./blog.html">
                   <span>Page</span>
-                  <i class="fa-solid fa-angle-up"></i>
-                  <i class="fa-solid fa-angle-down"></i>
+                  <i
+                    class="fa-solid fa-angle-up menu-arrow"
+                    aria-hidden="true"
+                  ></i>
                 </a>
               </li>
             </ul>
-          </div>
+          </nav>
           <!-- Header Contact -->
           <div class="header-contact">
             <span>Call : </span>

@@ -1,0 +1,189 @@
+@use "../abstracts";
+
+.section-intro {
+  padding: 150px 0;
+  background: var(--primary-color);
+
+  /* Intro Content */
+  .intro-content {
+    .sub-title {
+      font-family: var(--heading-font);
+      font-size: 1.8rem;
+      line-height: 30px;
+      margin-bottom: 15px;
+    }
+
+    .title {
+      font-weight: 700;
+      font-size: 6rem;
+      line-height: 70px;
+      margin-bottom: 15px;
+      width: 570px;
+    }
+
+    .desc {
+      font-size: 1.8rem;
+      line-height: 30px;
+      width: 470px;
+      margin-bottom: 40px;
+    }
+  }
+
+  /* Intro Picture */
+  .intro-picture {
+    position: relative;
+    width: 470px;
+    height: 476px;
+    background: var(--green-color);
+
+    &::before {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 10%;
+      height: 90%;
+      background: var(--yellow-color);
+    }
+
+    .play-video {
+      position: absolute;
+      top: -55px;
+      left: -60px;
+      z-index: 1;
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      background: var(--dark-color);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+
+      i {
+        font-size: 2rem;
+        color: white;
+      }
+
+      &:hover {
+        background: white;
+        border: 1px solid var(--dark-color);
+
+        i {
+          color: var(--dark-color);
+        }
+      }
+    }
+
+    .picture {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80%;
+      height: 100%;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+
+    .abstract {
+      position: absolute;
+      top: 150px;
+      right: -110px;
+      width: 164px;
+      height: 128px;
+      background-color: var(--secondary-color);
+      mask: url("../images/hero-decor.png") center / 100% 100% no-repeat;
+
+      img {
+        display: none;
+      }
+    }
+  }
+
+  /* Reponsive */
+  @include abstracts.make-media-query(xl) {
+    .intro-picture .abstract {
+      width: 80px;
+      right: -8px;
+    }
+  }
+
+  @include abstracts.make-media-query(lg) {
+    .intro-content {
+      .sub-title {
+        font-size: 1.7rem;
+      }
+
+      .title {
+        font-size: 5rem;
+      }
+
+      .desc {
+        font-size: 1.7rem;
+      }
+    }
+
+    .intro-picture {
+      width: 100%;
+    }
+  }
+
+  @include abstracts.make-media-query(md) {
+    padding: 80px 0;
+
+    .intro-picture {
+      width: 80%;
+      margin-top: 92px;
+      margin-left: auto;
+      margin-right: auto;
+
+      .play-video {
+        display: none;
+      }
+    }
+  }
+
+  @include abstracts.make-media-query(sm) {
+    .intro-content {
+      .sub-title {
+        font-size: 1.6rem;
+      }
+
+      .title {
+        width: 100%;
+        font-size: 4.5rem;
+      }
+
+      .desc {
+        width: 100%;
+        font-size: 1.6rem;
+      }
+    }
+
+    .intro-picture {
+      width: 100%;
+    }
+  }
+
+  @include abstracts.make-media-query(xs) {
+    .intro-content {
+      .title {
+        line-height: 55px;
+      }
+
+      .desc {
+        line-height: 25px;
+      }
+    }
+
+    .intro-picture {
+      width: 80%;
+      height: 300px;
+    }
+  }
+}

@@ -75,28 +75,64 @@
     display: flex;
     align-items: center;
     gap: 10px;
+    transition: color 0.5s ease;
 
     i {
       width: 1.2rem;
       height: 1.2rem;
+    }
+  }
 
-      &:nth-of-type(2) {
-        display: none;
+  .menu-arrow {
+    width: 1.2rem;
+    height: 1.2rem;
+    transition: transform 0.2s ease;
+  }
+
+  > li:hover > a,
+  > li > a:focus-visible {
+    color: var(--secondary-color);
+
+    .menu-arrow {
+      transform: rotate(180deg);
+    }
+  }
+
+  > .has-submenu {
+    position: relative;
+
+    &:hover,
+    &:focus-within {
+      > .submenu {
+        display: block;
       }
     }
   }
 
-  li:hover {
-    a {
-      color: var(--secondary-color);
-    }
+  .submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    z-index: 1;
+    transform: translateX(-50%);
+    min-width: 22rem;
+    padding: 1rem;
+    background: white;
+    box-shadow: 0 0.8rem 2rem rgb(0 0 0 / 10%);
 
-    i:nth-of-type(1) {
-      display: none;
-    }
+    > li > a {
+      justify-content: space-between;
+      padding: 1.2rem 1.6rem;
+      color: var(--grey-color);
 
-    i:nth-of-type(2) {
-      display: inline-block;
+      &:hover,
+      &:focus-visible {
+        color: var(--secondary-color);
+        .menu-arrow {
+          transform: rotate(90deg);
+        }
+      }
     }
   }
 }
@@ -115,6 +151,7 @@
   }
 }
 
+/* Reponsive */
 @include abstracts.make-media-query(lg) {
   .header-menu .menu a {
     padding: 15px;
@@ -139,16 +176,26 @@
   }
 
   .header-menu {
-    display: none;
-    height: 100vh;
+    position: fixed;
+    inset: 0 auto 0 0;
+    z-index: 1;
+    width: 60%;
     padding: 10px;
+    overflow-y: auto;
+    background: white;
+
+    transform: translateX(-100%);
+    visibility: hidden;
+    transition:
+      transform 0.3s ease,
+      visibility 0s linear 0.3s;
 
     .close-menu {
       display: block;
       width: fit-content;
       margin-left: auto;
       margin-right: 0;
-      padding: 20px;
+      padding: 15px;
 
       &:hover {
         color: var(--secondary-color);
@@ -159,13 +206,9 @@
   .btn-sidebar {
     &:has(input:checked) {
       ~ .header-menu {
-        display: initial;
-        position: absolute;
-        top: 0;
-        left: 0;
-        z-index: 1;
-        background: white;
-        width: 60%;
+        transform: translateX(0);
+        visibility: visible;
+        transition-delay: 0s;
       }
 
       ~ .menu-overlay {
@@ -179,16 +222,31 @@
   .header-menu .menu {
     flex-direction: column;
 
+    > li:not(:last-child) {
+      border-bottom: 1px solid var(--border-color);
+    }
+
     li a {
       display: flex;
       justify-content: space-between;
       align-items: center;
       padding: 20px;
     }
+
+    .submenu {
+      position: static;
+      transform: none;
+      min-width: 0;
+      padding-block: 0 0.8rem;
+      box-shadow: none;
+
+      > li > a {
+        padding-left: 2.4rem;
+      }
+    }
   }
 }
 
-/* Reponsive */
 @include abstracts.make-media-query(sm) {
   .btn-sidebar {
     img {
@@ -202,7 +260,7 @@
 
   .header-menu {
     .close-menu {
-      padding: 15px;
+      padding: 10px;
     }
 
     .menu li a {
