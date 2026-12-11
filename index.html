@@ -22,8 +22,8 @@
   referrerpolicy="no-referrer"
 />
 
-    <script type="module" crossorigin src="/f8-zoom-module-1/assets/index-C4-5HfzP.js"></script>
-    <link rel="stylesheet" crossorigin href="/f8-zoom-module-1/assets/index-53bz-gDM.css">
+    <script type="module" crossorigin src="/f8-zoom-module-1/assets/index-DhQKkz2G.js"></script>
+    <link rel="stylesheet" crossorigin href="/f8-zoom-module-1/assets/index-DsDXwYea.css">
   </head>
   <body>
     <div class="wrapper">
@@ -55,7 +55,7 @@
             aria-label="Close Menu"
           ></label>
           <!-- Header Menu -->
-          <div class="header-menu">
+          <nav class="header-menu">
             <label for="sidebar-toggle" class="close-menu">
               <i class="fa-solid fa-xmark"></i>
               <input type="checkbox" hidden />
@@ -64,40 +64,103 @@
               <li>
                 <a href="./index.html">
                   <span>Home</span>
-                  <i class="fa-solid fa-angle-up"></i>
-                  <i class="fa-solid fa-angle-down"></i>
+                  <i
+                    class="fa-solid fa-angle-up menu-arrow"
+                    aria-hidden="true"
+                  ></i>
                 </a>
               </li>
               <li>
                 <a href="./about.html">
                   <span>About</span>
-                  <i class="fa-solid fa-angle-up"></i>
-                  <i class="fa-solid fa-angle-down"></i>
+                  <i
+                    class="fa-solid fa-angle-up menu-arrow"
+                    aria-hidden="true"
+                  ></i>
                 </a>
               </li>
-              <li>
+              <li class="has-submenu">
                 <a href="./practice.html">
                   <span>Practice Areas</span>
-                  <i class="fa-solid fa-angle-up"></i>
-                  <i class="fa-solid fa-angle-down"></i>
+                  <i
+                    class="fa-solid fa-angle-up menu-arrow"
+                    aria-hidden="true"
+                  ></i>
                 </a>
+
+                <ul class="submenu">
+                  <li>
+                    <a href="./practice.html#divorce">
+                      <span>Divorce</span>
+                      <i
+                        class="fa-solid fa-angle-right menu-arrow"
+                        aria-hidden="true"
+                      ></i
+                    ></a>
+                  </li>
+                  <li>
+                    <a href="./practice.html#personal-injury"
+                      ><span>Personal Injury</span
+                      ><i
+                        class="fa-solid fa-angle-right menu-arrow"
+                        aria-hidden="true"
+                      ></i
+                    ></a>
+                  </li>
+                  <li>
+                    <a href="./practice.html#employment"
+                      ><span>Employment</span
+                      ><i
+                        class="fa-solid fa-angle-right menu-arrow"
+                        aria-hidden="true"
+                      ></i
+                    ></a>
+                  </li>
+                  <li>
+                    <a href="./practice.html#immigration"
+                      ><span>Immigration</span
+                      ><i
+                        class="fa-solid fa-angle-right menu-arrow"
+                        aria-hidden="true"
+                      ></i
+                    ></a>
+                  </li>
+                  <li>
+                    <a href="./practice.html#family"
+                      ><span>Family</span
+                      ><i
+                        class="fa-solid fa-angle-right menu-arrow"
+                        aria-hidden="true"
+                      ></i
+                    ></a>
+                  </li>
+                  <li>
+                    <a href="./practice.html#property"
+                      ><span>Property</span
+                      ><i
+                        class="fa-solid fa-angle-right menu-arrow"
+                        aria-hidden="true"
+                      ></i
+                    ></a>
+                  </li>
+                </ul>
               </li>
               <li>
                 <a href="./contact.html">
                   <span>Attorneys</span>
-                  <i class="fa-solid fa-angle-up"></i>
-                  <i class="fa-solid fa-angle-down"></i>
                 </a>
               </li>
               <li>
                 <a href="./blog.html">
                   <span>Page</span>
-                  <i class="fa-solid fa-angle-up"></i>
-                  <i class="fa-solid fa-angle-down"></i>
+                  <i
+                    class="fa-solid fa-angle-up menu-arrow"
+                    aria-hidden="true"
+                  ></i>
                 </a>
               </li>
             </ul>
-          </div>
+          </nav>
           <!-- Header Contact -->
           <div class="header-contact">
             <span>Call : </span>
@@ -110,6 +173,49 @@
 </header>
 
       <!-- End Header -->
+
+      <!-- Start Main -->
+      <main>
+        <!-- Start Section Intro -->
+        <section class="section-intro">
+          <div class="container">
+            <div class="row">
+              <!-- Intro Content -->
+              <div class="col-7 col-md-12">
+                <div class="intro-content">
+                  <p class="sub-title">#1 Law Firm in New York</p>
+                  <h1 class="title">
+                    Where People Meets Personalized Support.
+                  </h1>
+                  <p class="desc">
+                    Where every injury is personal. We are a different kind of
+                    law firm. Let our small, passionate group of trial lawyers
+                    fight for your rights!
+                  </p>
+                  <button class="btn">Get a Consultations</button>
+                </div>
+              </div>
+
+              <!-- Intro Picture -->
+              <div class="col-5 col-md-12">
+                <div class="intro-picture">
+                  <div class="play-video">
+                    <i class="fa-solid fa-play"></i>
+                  </div>
+                  <div class="picture">
+                    <img src="./images/hero.jpg" alt="Section Picture" />
+                  </div>
+                  <div class="abstract">
+                    <img src="./images/hero-decor.png" alt="Abstract-1" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- End Section Intro -->
+      </main>
+      <!-- End Main -->
     </div>
   </body>
 </html>
