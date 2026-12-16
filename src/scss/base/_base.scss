@@ -20,3 +20,7 @@ h5,
 h6 {
   font-family: var(--heading-font);
 }
+
+main > section {
+  padding: var(--section-padding);
+}

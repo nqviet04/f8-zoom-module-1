@@ -1,11 +1,11 @@
 @use "../abstracts";
 
 .header-wrapper {
-  background: #f8ebc9;
+  background: var(--primary-color);
 }
 
 .header-nav {
-  margin-top: 30px;
+  margin-top: 3rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -14,7 +14,6 @@
 /* Header Logo */
 .header-logo {
   a {
-    display: block;
     text-decoration: none;
     font-family: var(--heading-font);
     color: var(--dark-color);
@@ -25,8 +24,8 @@
   }
 
   img {
-    width: 31px;
-    height: 31px;
+    width: 3.1rem;
+    height: 3.1rem;
   }
 
   a span:nth-of-type(1) {
@@ -70,11 +69,11 @@
 .menu {
   a {
     text-decoration: none;
-    padding: 20px;
+    padding: 2rem;
     color: var(--dark-color);
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 1rem;
     transition: color 0.5s ease;
 
     i {
@@ -104,22 +103,37 @@
     &:hover,
     &:focus-within {
       > .submenu {
-        display: block;
+        max-height: 45rem;
+        padding-block: var(--submenu-open-padding);
+        opacity: 1;
+        visibility: visible;
+        transition-delay: 0s;
       }
     }
   }
 
   .submenu {
-    display: none;
+    --submenu-open-padding: 1rem;
+
     position: absolute;
     top: 100%;
     left: 50%;
-    z-index: 1;
+    z-index: 2;
     transform: translateX(-50%);
     min-width: 22rem;
-    padding: 1rem;
     background: white;
     box-shadow: 0 0.8rem 2rem rgb(0 0 0 / 10%);
+
+    max-height: 0;
+    padding: 0 1rem;
+    overflow: hidden;
+    opacity: 0;
+    visibility: hidden;
+    transition:
+      max-height 0.5s ease,
+      padding-block 0.5s ease,
+      opacity 0.3s ease,
+      visibility 0s linear 0.5s;
 
     > li > a {
       justify-content: space-between;
@@ -129,6 +143,7 @@
       &:hover,
       &:focus-visible {
         color: var(--secondary-color);
+
         .menu-arrow {
           transform: rotate(90deg);
         }
@@ -154,7 +169,7 @@
 /* Reponsive */
 @include abstracts.make-media-query(lg) {
   .header-menu .menu a {
-    padding: 15px;
+    padding: 1.5rem;
   }
 }
 
@@ -171,7 +186,7 @@
     display: block;
 
     .sidebar {
-      padding: 10px;
+      padding: 1rem;
     }
   }
 
@@ -180,8 +195,10 @@
     inset: 0 auto 0 0;
     z-index: 1;
     width: 60%;
-    padding: 10px;
+    padding: 1rem;
+    height: 100vh;
     overflow-y: auto;
+    scrollbar-gutter: stable;
     background: white;
 
     transform: translateX(-100%);
@@ -195,7 +212,7 @@
       width: fit-content;
       margin-left: auto;
       margin-right: 0;
-      padding: 15px;
+      padding: 1.5rem;
 
       &:hover {
         color: var(--secondary-color);
@@ -223,21 +240,22 @@
     flex-direction: column;
 
     > li:not(:last-child) {
-      border-bottom: 1px solid var(--border-color);
+      border-bottom: 0.1rem solid var(--border-color);
     }
 
     li a {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 20px;
+      padding: 2rem;
     }
 
     .submenu {
+      --submenu-open-padding: 0 0.8rem;
+
       position: static;
       transform: none;
       min-width: 0;
-      padding-block: 0 0.8rem;
       box-shadow: none;
 
       > li > a {
@@ -249,7 +267,7 @@
 
 @include abstracts.make-media-query(sm) {
   .btn-sidebar {
-    img {
+    i {
       font-size: 1.6rem;
     }
 
@@ -259,12 +277,13 @@
   }
 
   .header-menu {
+    width: 50%;
     .close-menu {
-      padding: 10px;
+      padding: 1rem;
     }
 
     .menu li a {
-      padding: 15px;
+      padding: 1.5rem;
     }
   }
 
@@ -280,13 +299,17 @@
 }
 
 @include abstracts.make-media-query(xs) {
+  .header-menu {
+    width: 20rem;
+  }
+
   .btn-sidebar {
-    img {
+    i {
       font-size: 1.4rem;
     }
 
     &:has(input:checked) ~ .header-menu {
-      width: 200px;
+      width: 20rem;
     }
   }
 

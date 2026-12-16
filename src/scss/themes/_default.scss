@@ -1,3 +1,5 @@
+@use "../abstracts";
+
 :root {
   --primary-color: #f8ebc9;
   --secondary-color: #fd6038;
@@ -9,5 +11,46 @@
   --grey-color: #586863;
   --border-color: #e6efec;
 
+  --section-padding: 10rem 0;
+
   --heading-font: "Roboto Slab", serif;
+}
+
+.sub-title {
+  font-family: var(--heading-font);
+  color: var(--grey-color);
+  font-size: 1.8rem;
+  line-height: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.title {
+  color: var(--dark-color);
+  font-size: 4.2rem;
+  font-weight: 700;
+  line-height: 5.2rem;
+  margin-bottom: 1rem;
+}
+
+.desc {
+  color: var(--grey-color);
+  font-size: 1.8rem;
+  line-height: 3rem;
+  margin-bottom: 5rem;
+}
+
+@include abstracts.make-media-query(lg) {
+  .sub-title {
+    font-size: 1.6rem;
+  }
+
+  .title {
+    font-size: 3.2rem;
+    line-height: 4rem;
+  }
+
+  .desc {
+    font-size: 1.6rem;
+    line-height: 2.5rem;
+  }
 }
