@@ -1,0 +1,179 @@
+@use "../abstracts";
+@use "../themes/default";
+
+/* Start Section About-Intro */
+.section-about-intro {
+  .sub-title {
+    color: var(--dark-color);
+  }
+
+  @include abstracts.make-media-query(xs) {
+    .intro-content .title {
+      font-size: 4.5rem;
+    }
+  }
+}
+/* End Section About-Intro */
+
+/* Start Section About Overview */
+.section-about-overview {
+  padding-top: 13rem;
+  .overview-row {
+    align-items: center;
+    padding-bottom: 13rem;
+
+    .overview-content {
+      .desc {
+        margin-bottom: 2rem;
+      }
+
+      .btn:hover {
+        background: var(--dark-color);
+        color: white;
+      }
+    }
+
+    .overview-picture {
+      --decor-offset: -5.3%;
+
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1/1;
+      position: relative;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      &::before,
+      &::after {
+        content: "";
+        position: absolute;
+        z-index: -1;
+        width: 48%;
+        height: 53%;
+      }
+
+      &::before {
+        top: var(--decor-offset);
+        right: var(--decor-offset);
+        background: var(--secondary-color);
+      }
+
+      &::after {
+        bottom: var(--decor-offset);
+        left: var(--decor-offset);
+        background: var(--green-color);
+      }
+    }
+  }
+
+  .overview-stats {
+    background: var(--secondary-color);
+    text-align: center;
+    padding: 5rem;
+    color: white;
+
+    .sub-title {
+      font-family: "Manrope", sans-serif;
+      font-size: 1.6rem;
+    }
+    .sub-title,
+    .title {
+      color: white;
+    }
+  }
+
+  @include abstracts.make-media-query(xs) {
+    .overview-row .overview-picture {
+      --decor-offset: max(-5.3%, -1rem);
+    }
+  }
+}
+/* End Section About Overview */
+
+/* Start Section About Team */
+.section-about-team {
+  background: var(--dark-color);
+  text-align: center;
+  margin-bottom: 13rem;
+
+  .team-content {
+    .sub-title {
+      color: var(--secondary-color);
+    }
+    .title {
+      color: white;
+    }
+    .desc {
+      color: var(--gray-color);
+    }
+  }
+
+  .team-members {
+    align-items: stretch;
+
+    > .col-4 {
+      display: flex;
+    }
+
+    .card {
+      background: white;
+      padding: 5rem 3rem 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3rem;
+      width: 100%;
+
+      .avt {
+        width: 20rem;
+        height: 20rem;
+
+        img {
+          width: 100%;
+          height: 100%;
+          border-radius: 50%;
+          object-fit: cover;
+        }
+      }
+
+      .infor .desc {
+        font-size: 2rem;
+        font-weight: 600;
+      }
+
+      .social {
+        background: #f2f2f2;
+        padding: 0.5rem;
+        visibility: hidden;
+
+        a {
+          background: none;
+          color: var(--grey-color);
+          font-size: 1.6rem;
+          padding: 1rem;
+
+          &:hover {
+            color: var(--secondary-color);
+          }
+        }
+      }
+    }
+
+    .card:hover {
+      .avt img {
+        border: 2px solid var(--secondary-color);
+      }
+
+      .social {
+        visibility: visible;
+        margin-top: auto;
+      }
+    }
+  }
+}
+
+/* End Section About Team */

@@ -25,6 +25,8 @@ export default defineConfig({
         blog: path.resolve(__dirname, "src/blog.html"),
         contact: path.resolve(__dirname, "src/contact.html"),
         practice: path.resolve(__dirname, "src/practice.html"),
+        practiceDetails: path.resolve(__dirname, "src/practice-details.html"),
+        attorneys: path.resolve(__dirname, "src/attorneys.html"),
         // Thêm trang khác nếu có
       },
     },

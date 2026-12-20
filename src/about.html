@@ -11,6 +11,161 @@
       <!-- Start Header -->
       <%- include("./partials/header.ejs") %>
       <!-- End Header -->
+
+      <!-- Start Main -->
+      <main>
+        <!-- Start Section About-Intro -->
+        <section class="section-about-intro intro-layout">
+          <div class="container">
+            <div class="row">
+              <div class="col">
+                <div class="intro-content">
+                  <p class="sub-title">WHAT WE ARE</p>
+                  <h1 class="title">Seriously unbelievable client service</h1>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- End Section About-Intro -->
+
+        <!-- Start Section About Overview -->
+        <section class="section-about-overview">
+          <div class="container">
+            <div class="row gy-5 overview-row">
+              <div class="col-5 col-sm-12">
+                <article class="overview-content">
+                  <p class="sub-title">WHO WE ARE</p>
+                  <h2 class="title">We look at the law differently</h2>
+                  <p class="desc">
+                    By cooperating with over 100 lawyers across the region, our
+                    original values remain an integral part of our philosophy
+                    and approach to client work. We are perfectly placed to take
+                    you through.
+                  </p>
+                  <button class="btn">More Details</button>
+                </article>
+              </div>
+              <div class="col-6 offset-1 offset-sm-0 col-sm-12">
+                <div class="overview-picture">
+                  <img
+                    src="./images/about-who-we-are.jpg"
+                    alt="Overview Picture-1"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="row gy-5 overview-row">
+              <div class="col-6 col-sm-12">
+                <div class="overview-picture">
+                  <img
+                    src="./images/about-what-we-do.jpg"
+                    alt="Overview Picture-2"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              <div class="offset-1 offset-sm-0 col-5 col-sm-12">
+                <article class="overview-content">
+                  <p class="sub-title">WHAT WE DO</p>
+                  <h2 class="title">Defining success together</h2>
+                  <p class="desc">
+                    The synergy between our real estate and banking and finance
+                    teams provides our clients with particular expertise on real
+                    estate project finance in each of the countries in our
+                    region.
+                  </p>
+                  <button class="btn">More Details</button>
+                </article>
+              </div>
+            </div>
+
+            <div class="row gy-3 overview-stats">
+              <div class="col-3 col-md-6 col-sm-12">
+                <p class="sub-title">COMPANY FOUNDED</p>
+                <h2 class="title">1984</h2>
+              </div>
+              <div class="col-3 col-md-6 col-sm-12">
+                <p class="sub-title">CASES SOLVED</p>
+                <h2 class="title">2450</h2>
+              </div>
+              <div class="col-3 col-md-6 col-sm-12">
+                <p class="sub-title">HAPPY CLIENTS</p>
+                <h2 class="title">98%</h2>
+              </div>
+              <div class="col-3 col-md-6 col-sm-12">
+                <p class="sub-title">AWARDS WON</p>
+                <h2 class="title">150</h2>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- End Section About Overview -->
+
+        <!-- Start Section About Team -->
+        <section class="section-about-team">
+          <div class="container">
+            <div class="row">
+              <div class="col">
+                <div class="team-content">
+                  <p class="sub-title">MEET US</p>
+                  <h2 class="title">Our team</h2>
+                  <p class="desc">
+                    Lawyers provide best legal advice under competitive terms.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="row gy-3 team-members">
+              <div class="col-4 col-md-12">
+                <div class="card">
+                  <div class="avt">
+                    <img src="./images/about-team-1.jpg" alt="Member-1" />
+                  </div>
+                  <div class="infor">
+                    <h2 class="title">Anna Torpey</h2>
+                    <p class="desc">HEAD OF LEARNING</p>
+                  </div>
+                  <%- include("./partials/social.ejs") %>
+                </div>
+              </div>
+              <div class="col-4 col-md-12">
+                <div class="card">
+                  <div class="avt">
+                    <img src="./images/about-team-2.jpg" alt="Member-1" />
+                  </div>
+                  <div class="infor">
+                    <h2 class="title">Jonathan Kane</h2>
+                    <p class="desc">PARTNER</p>
+                  </div>
+                  <%- include("./partials/social.ejs") %>
+                </div>
+              </div>
+              <div class="col-4 col-md-12">
+                <div class="card">
+                  <div class="avt">
+                    <img src="./images/about-team-3.jpg" alt="Member-3" />
+                  </div>
+                  <div class="infor">
+                    <h2 class="title">Mark Johnson</h2>
+                    <p class="desc">ASSOCIATE</p>
+                  </div>
+                  <%- include("./partials/social.ejs") %>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- End Section About Team -->
+      </main>
+      <!-- End Main -->
+
+      <!-- Start Footer -->
+      <%- include("./partials/footer.ejs") %>
+      <!-- End Footer -->
     </div>
     <script type="module" src="./main.js"></script>
   </body>

@@ -310,64 +310,6 @@
 }
 /* End Section About */
 
-/* Start Section Services */
-.section-services {
-  /* Service Content */
-  .services-content {
-    text-align: center;
-  }
-
-  /* Service List */
-  .services-list {
-    text-align: center;
-
-    .card {
-      position: relative;
-      display: block;
-      width: 100%;
-      aspect-ratio: 1/1;
-      overflow: hidden;
-      cursor: pointer;
-
-      img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        transition: transform 0.3s ease;
-      }
-
-      &:hover img {
-        transform: scale(1.1);
-      }
-
-      .btn {
-        position: absolute;
-        bottom: 5%;
-        left: 10%;
-        width: 80%;
-        font-weight: 700;
-      }
-    }
-  }
-
-  .services-actions {
-    text-align: center;
-    margin-top: 5rem;
-
-    .btn:hover {
-      background-color: var(--dark-color);
-      color: white;
-    }
-  }
-
-  @include abstracts.make-media-query(lg) {
-    .btn {
-      font-size: 1.5rem;
-    }
-  }
-}
-/* End Section Services */
-
 /* Start Section Features */
 .section-features {
   padding-top: 0;
@@ -377,40 +319,6 @@
 
     + .features-row {
       padding-top: 10rem;
-    }
-
-    .features-picture {
-      position: relative;
-      width: 100%;
-      height: auto;
-      aspect-ratio: 1/1;
-
-      img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-      }
-
-      &::before {
-        content: "";
-        position: absolute;
-        top: 0;
-        right: 0;
-        width: 2rem;
-        height: 40%;
-        background: var(--secondary-color);
-      }
-
-      .abstract {
-        position: absolute;
-        top: 50%;
-        transform: translateY(-50%);
-        left: -8%;
-        width: 11.7rem;
-        height: 11.2rem;
-        background-color: var(--secondary-color);
-        mask: url("/images/features-1-decor.png") center / 100% 100% no-repeat;
-      }
     }
 
     .features-content {
@@ -440,146 +348,21 @@
         color: white;
       }
     }
-
-    &:last-child {
-      .features-picture::before {
-        background: var(--green-color);
-        top: auto;
-        bottom: 0;
-      }
-      .features-picture {
-        .abstract {
-          mask: url("/images/features-2-decor.png") center / 100% 100% no-repeat;
-          background: var(--green-color);
-        }
-      }
-    }
   }
 
   @include abstracts.make-media-query(lg) {
-    .features-row {
-      .features-content {
-        width: 100%;
-      }
+    .features-row .features-content {
+      width: 100%;
     }
   }
 
   @include abstracts.make-media-query(sm) {
-    .features-row {
-      &:first-child {
-        flex-direction: column-reverse;
-      }
-
-      .features-picture {
-        .abstract {
-          left: -4%;
-          width: 9rem;
-          height: 10rem;
-        }
-      }
+    .features-row:first-child {
+      flex-direction: column-reverse;
     }
   }
 }
 /* End Section Features */
-
-/* Start Section Team */
-.section-team {
-  background: var(--dark-color);
-
-  .team-content {
-    width: 47rem;
-    margin-inline: auto;
-    text-align: center;
-
-    .sub-title {
-      color: var(--secondary-color);
-    }
-
-    .title {
-      color: white;
-    }
-
-    .desc {
-      color: var(--gray-color);
-    }
-  }
-
-  .team-members .card {
-    .inner-img {
-      position: relative;
-      width: 100%;
-      height: auto;
-      aspect-ratio: 1/1;
-      overflow: hidden;
-
-      img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        transition: transform 0.3s ease;
-      }
-
-      .btn {
-        position: absolute;
-        left: 50%;
-        transform: translateX(-50%);
-        bottom: 10%;
-        padding: 1.5rem 5rem;
-        opacity: 0;
-        pointer-events: none;
-        transform: translate(-50%, 2rem);
-
-        transition:
-          opacity 0.3s ease,
-          transform 0.3s ease;
-      }
-
-      &:hover {
-        img {
-          transform: scale(1.1);
-        }
-        .btn {
-          opacity: 1;
-          pointer-events: auto;
-          transform: translate(-50%, 0);
-        }
-      }
-    }
-
-    .inner-infor {
-      margin-top: 1.5rem;
-      text-align: center;
-
-      .name {
-        color: white;
-        font-size: 2.2rem;
-        font-weight: 700;
-        line-height: 3.2rem;
-      }
-
-      .position {
-        color: var(--gray-color);
-        font-size: 1.6rem;
-        line-height: 2.8rem;
-      }
-    }
-  }
-
-  @include abstracts.make-media-query(lg) {
-    .team-members {
-      .card .inner-img .btn {
-        width: 70%;
-      }
-    }
-  }
-
-  @include abstracts.make-media-query(sm) {
-    .team-content {
-      width: 100%;
-    }
-  }
-}
-/* End Section Team */
 
 /* Start Section Awards */
 .section-awards {
@@ -994,25 +777,3 @@
   }
 }
 /* End Section Blog */
-
-/* Start Section CTA */
-.section-cta {
-  background: var(--green-color);
-
-  .cta-content {
-    margin-inline: auto;
-    width: 47rem;
-    text-align: center;
-
-    :is(.sub-title, .title, .desc) {
-      color: white;
-    }
-  }
-
-  @include abstracts.make-media-query(xs) {
-    .cta-content {
-      width: 100%;
-    }
-  }
-}
-/* End Section CTA */

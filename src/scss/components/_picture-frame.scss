@@ -1,0 +1,61 @@
+@use "../abstracts";
+
+.picture-frame {
+  --frame-color: var(--secondary-color);
+
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    background: var(--frame-color);
+    pointer-events: none;
+  }
+
+  &::before {
+    top: 0;
+    right: 0;
+    width: 2rem;
+    height: 40%;
+  }
+
+  &::after {
+    top: 50%;
+    left: -8%;
+    transform: translateY(-50%);
+    width: 11.7rem;
+    height: 11.2rem;
+    mask: url("/images/features-1-decor.png") center / 100% 100% no-repeat;
+  }
+
+  &--green {
+    --frame-color: var(--green-color);
+
+    &::before {
+      top: auto;
+      bottom: 0;
+    }
+
+    &::after {
+      mask-image: url("/images/features-2-decor.png");
+    }
+  }
+
+  @include abstracts.make-media-query(sm) {
+    &::after {
+      left: max(-4%, -1.5rem);
+      width: 9rem;
+      height: 10rem;
+    }
+  }
+}

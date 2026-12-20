@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Attorneys - Law Firm</title>
+    <%- include("./partials/head.ejs") %>
+  </head>
+  <body>
+    <div class="wrapper">
+      <!-- Start Header -->
+      <%- include("./partials/header.ejs") %>
+      <!-- End Header -->
+
+      <!-- Start Main -->
+      <main>
+        <!-- Start Section Attorneys Intro -->
+        <section class="section-attorneys-intro">
+          <div class="container">
+            <div class="row gy-3">
+              <!-- Intro Content -->
+              <div class="col-5 col-md-12">
+                <div class="intro-content">
+                  <p class="sub-title">#1 Law Firm in New York</p>
+
+                  <h1 class="title">Our Experience Attorneys To Help You</h1>
+
+                  <p class="desc">
+                    Where every injury is personal. We are a different kind of
+                    law firm. Let our small, passionate group of trial lawyers
+                    fight for your rights!
+                  </p>
+
+                  <div class="scroll">
+                    <div class="img">
+                      <img src="./images/mouse.png" alt="Mouse" />
+                    </div>
+                    <span>Scroll Down</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Intro Picture -->
+              <div class="col-6 offset-1 offset-md-0 col-md-12">
+                <div class="picture-frame">
+                  <img src="./images/blog-2.jpg" alt="Intro Picture" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- End Section Attorneys Intro -->
+
+        <!-- Start Section Team -->
+        <%- include("./partials/section-team.ejs") %>
+        <!-- End Section Team -->
+
+        <!-- Start Section CTA -->
+        <%- include("./partials/section-cta.ejs") %>
+        <!-- End Section CTA -->
+      </main>
+      <!-- End Main -->
+
+      <!-- Start Footer -->
+      <%- include("./partials/footer.ejs") %>
+      <!-- End Footer -->
+    </div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

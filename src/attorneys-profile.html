@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Attorneys Profile - Law Firm</title>
+    <%- include("./partials/head.ejs") %>
+  </head>
+  <body>
+    <div class="wrapper">
+      <!-- Start Header -->
+      <%- include("./partials/header.ejs") %>
+      <!-- End Header -->
+
+      <main>
+        <!-- Start Section Profile -->
+        <article class="section-profile">
+          <div class="container">
+            <div class="row gy-md-4">
+              <!-- Profile Info -->
+              <div class="col-4 col-md-12">
+                <div class="profile-info">
+                  <div class="profile-picture">
+                    <img src="./images/lawyer-profile.jpg" alt="Jamie Watts" />
+                  </div>
+
+                  <h1 class="name">Jamie Watts</h1>
+                  <p class="position">Partner</p>
+
+                  <dl class="profile-contact">
+                    <dt>Phone:</dt>
+                    <dd>(000) 123-4567</dd>
+
+                    <dt>Email:</dt>
+                    <dd>jamie@example.com</dd>
+
+                    <dt>Fax:</dt>
+                    <dd>(000) 123-4567</dd>
+                  </dl>
+
+                  <%- include("./partials/social.ejs") %>
+                </div>
+              </div>
+
+              <!-- Details Content -->
+              <div class="col-8 col-md-12">
+                <div class="details-content">
+                  <!-- Biography -->
+                  <section class="details-item">
+                    <h2 class="title">Biography</h2>
+
+                    <p class="desc">
+                      Jamie Watts is a highly experienced energy and
+                      communications attorney who represents a broad range of
+                      regulated entities and stakeholders across Louisiana.
+                      Jamie’s clients include customers of electric utilities, a
+                      regional transmission organization, telecom and broadband
+                      providers, a local natural gas utility, common carriers,
+                      maritime pilots and non-profit public entities (including
+                      the Louisiana Utilities Restoration Corporation), as well
+                      as major industrial, retail and technology companies.
+                      Jamie advises clients on the full spectrum of regulatory
+                      compliance issues and commercial transactions involving
+                      electricity produced and distributed from traditional and
+                      renewable sources and securitization of system-restoration
+                      costs. She also routinely represents entities before the
+                      Louisiana Public Service Commission, the New Orleans City
+                      Council and the Federal Energy Regulatory Commission
+                      (FERC) on rate cases, change of control applications and
+                      related matters.
+                    </p>
+
+                    <p class="desc">
+                      Jamie understands her clients’ strategic objectives and
+                      the value of the products and services they deliver to the
+                      broader community, and helps develop solutions that
+                      identify and achieve mutual goals. Jamie’s broad client
+                      base (which ranges from Fortune 500 enterprises to local
+                      utilities and businesses) is another key asset: She
+                      regularly adopts lessons learned in one arena to help
+                      executives identify, manage and minimize potential risks
+                      in their own businesses.
+                    </p>
+
+                    <p class="desc">
+                      Recognized as a leading lawyer by Chambers and Partners
+                      and other legal and industry ratings agencies, Jamie also
+                      is a familiar and respected presence in corporate
+                      boardrooms and in the offices of state regulatory agencies
+                      and local governments. She understands the priorities of
+                      elected and appointed officials as well as the internal
+                      processes of the departments they lead. Jamie draws on
+                      this knowledge to help clients navigate complex
+                      application, approval and compliance procedures and
+                      resolve disputes early and effectively. Jamie also has
+                      significant experience in estate planning and succession
+                      matters, and regularly supervises the work of attorneys at
+                      the firm who assist her in providing these services.
+                    </p>
+
+                    <p class="desc">
+                      While in law school, Jamie served a clerkship for Long Law
+                      Firm and other private and public legal departments;
+                      today, she serves as Co-Managing Partner for the firm.
+                    </p>
+                  </section>
+
+                  <!-- Education -->
+                  <section class="details-item">
+                    <h2 class="title">Education</h2>
+
+                    <ul class="list">
+                      <li>J.D., Loyola University Chicago School of Law</li>
+                      <li>
+                        B.A., University of Southern California, Cum Laude
+                      </li>
+                    </ul>
+                  </section>
+
+                  <!-- Practice Areas -->
+                  <section class="details-item">
+                    <h2 class="title">Practice Areas</h2>
+
+                    <ul class="list">
+                      <li>Administrative Law: Regulated Entities</li>
+                      <li>Business Structure & Transactions</li>
+                      <li>Estate Planning & Successions</li>
+                      <li>Utilities: Energy & Telecommunications</li>
+                    </ul>
+                  </section>
+
+                  <!-- Experience -->
+                  <section class="details-item">
+                    <h2 class="title">Experience</h2>
+
+                    <p class="desc">
+                      Among the many successes Betsy has obtained for her
+                      clients include:
+                    </p>
+
+                    <ul class="list">
+                      <li>
+                        Successfully argued appeal to maintain summary judgment
+                        in favor of large sporting goods supplier on trade
+                        practice and unfair practices claim
+                      </li>
+                      <li>
+                        Defense verdict in favor of major land development
+                        company in lawsuit seeking to invalidate provisions in
+                        land covenants
+                      </li>
+                      <li>
+                        Defense verdict for a regional bank accused of violating
+                        the federal Fair Credit Reporting Act
+                      </li>
+                      <li>
+                        Jury trial verdict in favor of local construction
+                        company in a breach of warranty claim
+                      </li>
+                    </ul>
+                  </section>
+
+                  <!-- Awards & Leadership Roles -->
+                  <section class="details-item">
+                    <h2 class="title">Awards & Leadership Roles</h2>
+
+                    <ul class="list">
+                      <li>Member, American Board of Trial Advocates (ABOTA)</li>
+                      <li>
+                        2020 President, The National Trial Lawyers: Top 40 under
+                        40
+                      </li>
+                      <li>
+                        2015-2020 Super Lawyers Southern California Rising Stars
+                        Honoree
+                      </li>
+                    </ul>
+                  </section>
+
+                  <!-- Affiliations -->
+                  <section class="details-item">
+                    <h2 class="title">Affiliations</h2>
+
+                    <ul class="list">
+                      <li>American Bar Association</li>
+                      <li>Arkansas Bar Association</li>
+                      <li>
+                        Pulaski County Bar Association, Board of Directors,
+                        2015-2017
+                      </li>
+                      <li>Henry Woods Inn of Court, Member</li>
+                      <li>Riverfest Inc., Board Member, 2017</li>
+                    </ul>
+                  </section>
+
+                  <!-- Bar Admission -->
+                  <section class="details-item">
+                    <h2 class="title">Bar Admission</h2>
+
+                    <ul class="list">
+                      <li>Louisiana</li>
+                    </ul>
+                  </section>
+
+                  <!-- Court Admission -->
+                  <section class="details-item">
+                    <h2 class="title">Court Admission</h2>
+
+                    <ul class="list">
+                      <li>Florida State Courts, 2020</li>
+                      <li>North Carolina State Courts, 2017</li>
+                      <li>California State Courts (Inactive Status), 2012</li>
+                      <li>
+                        U.S. District Court, Central District of California
+                      </li>
+                      <li>U.S. Court of Appeals for the Ninth Circuit</li>
+                    </ul>
+                  </section>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        <!-- End Section Profile -->
+      </main>
+
+      <!-- Start Footer -->
+      <%- include("./partials/footer.ejs") %>
+      <!-- End Footer -->
+    </div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

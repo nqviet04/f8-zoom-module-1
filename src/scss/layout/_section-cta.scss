@@ -1,0 +1,23 @@
+@use "../abstracts";
+
+/* Start Section CTA */
+.section-cta {
+  background: var(--green-color);
+
+  .cta-content {
+    margin-inline: auto;
+    width: 47rem;
+    text-align: center;
+
+    :is(.sub-title, .title, .desc) {
+      color: white;
+    }
+  }
+
+  @include abstracts.make-media-query(xs) {
+    .cta-content {
+      width: 100%;
+    }
+  }
+}
+/* End Section CTA */

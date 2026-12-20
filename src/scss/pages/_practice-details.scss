@@ -1,0 +1,36 @@
+@use "../abstracts";
+
+.section-practice-details {
+  padding-bottom: 10rem;
+
+  .details-picture {
+    width: 100%;
+    aspect-ratio: 1170 / 570;
+
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  .details-content {
+    margin-top: 7rem;
+
+    .list {
+      color: var(--dark-color);
+      font-weight: 500;
+
+      li + li {
+        margin-top: 3rem;
+      }
+    }
+  }
+
+  @include abstracts.make-media-query(sm) {
+    .details-content {
+      margin-top: 4rem;
+    }
+  }
+}

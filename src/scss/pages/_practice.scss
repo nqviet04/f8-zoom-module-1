@@ -1,0 +1,8 @@
+@use "../abstracts";
+@use "../themes/default";
+.section-practice-intro .intro-content {
+  .desc {
+    color: var(--dark-color);
+    margin-top: 3rem;
+  }
+}

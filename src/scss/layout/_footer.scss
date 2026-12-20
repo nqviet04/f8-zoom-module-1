@@ -63,28 +63,6 @@
           margin-bottom: 0;
         }
       }
-
-      .social {
-        display: flex;
-        align-items: center;
-        gap: 1rem;
-
-        a {
-          text-decoration: none;
-          width: 3.6rem;
-          height: 3.6rem;
-          display: flex;
-          justify-content: center;
-          align-items: center;
-          background: var(--grey-color);
-          color: white;
-          font-size: 1.4rem;
-
-          &:hover {
-            background: var(--secondary-color);
-          }
-        }
-      }
     }
   }
 
