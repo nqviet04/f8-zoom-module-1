@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog - Law Firm</title>
+    <%- include("./partials/head.ejs") %>
+  </head>
+  <body>
+    <div class="wrapper">
+      <!-- Start Header -->
+      <%- include("./partials/header.ejs") %>
+      <!-- End Header -->
+
+      <main class="blog-page">
+        <!-- Start Section Posts -->
+        <section class="section-posts">
+          <div class="container">
+            <!-- Posts Heading -->
+            <div class="row">
+              <div class="col-12">
+                <div class="posts-heading">
+                  <div class="post-title">
+                    <h1 class="title">Justice Law Firm</h1>
+                    <h2 class="title">Press Releases</h2>
+                  </div>
+
+                  <div class="posts-filter">
+                    <button class="btn active">All</button>
+                    <button class="btn">Recent</button>
+                    <button class="btn">Popular</button>
+                    <button class="btn">Trending</button>
+                    <button class="btn">Oldest</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Blog Content -->
+            <ul class="row gy-4 row-cols-3 row-cols-sm-1 blog-content">
+              <!-- Blog Card 1 -->
+              <li>
+                <article class="card">
+                  <div class="inner-img">
+                    <img src="./images/blog-1.jpg" alt="Card-Blog-1" />
+                  </div>
+
+                  <%- include("./partials/blog-card-content.ejs") %>
+                </article>
+              </li>
+
+              <!-- Blog Card 2 -->
+              <li>
+                <article class="card">
+                  <div class="inner-img">
+                    <img src="./images/blog-2.jpg" alt="Card-Blog-2" />
+                  </div>
+
+                  <%- include("./partials/blog-card-content.ejs") %>
+                </article>
+              </li>
+
+              <!-- Blog Card 3 -->
+              <li>
+                <article class="card">
+                  <div class="inner-img">
+                    <img src="./images/blog-4.jpg" alt="Card-Blog-3" />
+                  </div>
+
+                  <div class="inner-person">
+                    <img
+                      src="./images/blog-attorney.jpg"
+                      alt="Mitchell Starc"
+                      loading="lazy"
+                    />
+
+                    <div class="infor">
+                      <span>Mitchell Starc</span>
+                      <span>Attorney at Law</span>
+                    </div>
+                  </div>
+
+                  <h3 class="card-title">
+                    What to Expect When You are Charged with DUI
+                  </h3>
+
+                  <a href="#" class="card-link">Learn More</a>
+                </article>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <!-- End Section Posts -->
+
+        <!-- Start Section Newsletter -->
+        <section class="section-newsletter">
+          <div class="container">
+            <div class="row">
+              <div class="col-12">
+                <div class="newsletter-content">
+                  <p class="sub-title">#Newsletter</p>
+
+                  <h2 class="title">Subscribe Our Newsletter</h2>
+
+                  <form class="newsletter-form">
+                    <input
+                      type="email"
+                      name="email"
+                      placeholder="Enter your email"
+                      aria-label="Email address"
+                      autocomplete="email"
+                      required
+                    />
+
+                    <button type="submit" class="btn">Subscribe</button>
+                  </form>
+
+                  <p class="desc">
+                    The latest Law News.
+                    <span>Stright to your inbox</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- End Section Newsletter -->
+
+        <!-- Start Section CTA -->
+        <%- include("./partials/section-cta.ejs") %>
+        <!-- End Section CTA -->
+
+        <!-- Start Section More Posts -->
+        <section class="section-more-posts">
+          <div class="container">
+            <!-- Blog Content -->
+            <ul class="row gy-4 row-cols-3 row-cols-sm-1 blog-content">
+              <!-- Blog Card 4 -->
+              <li>
+                <article class="card">
+                  <div class="inner-img">
+                    <img src="./images/blog-5.jpg" alt="" loading="lazy" />
+                  </div>
+
+                  <%- include("./partials/blog-card-content.ejs") %>
+                </article>
+              </li>
+
+              <!-- Blog Card 5 -->
+              <li>
+                <article class="card">
+                  <div class="inner-img">
+                    <img src="./images/blog-6.jpg" alt="" loading="lazy" />
+                  </div>
+
+                  <%- include("./partials/blog-card-content.ejs") %>
+                </article>
+              </li>
+
+              <!-- Blog Card 6 -->
+              <li>
+                <article class="card">
+                  <div class="inner-img">
+                    <img src="./images/blog-7.jpg" alt="" loading="lazy" />
+                  </div>
+
+                  <%- include("./partials/blog-card-content.ejs") %>
+                </article>
+              </li>
+
+              <!-- Blog Card 7 -->
+              <li>
+                <article class="card">
+                  <div class="inner-img">
+                    <img src="./images/blog-8.jpg" alt="" loading="lazy" />
+                  </div>
+
+                  <%- include("./partials/blog-card-content.ejs") %>
+                </article>
+              </li>
+
+              <!-- Blog Card 8 -->
+              <li>
+                <article class="card">
+                  <div class="inner-img">
+                    <img src="./images/blog-9.jpg" alt="" loading="lazy" />
+                  </div>
+
+                  <%- include("./partials/blog-card-content.ejs") %>
+                </article>
+              </li>
+
+              <!-- Blog Card 9 -->
+              <li>
+                <article class="card">
+                  <div class="inner-img">
+                    <img src="./images/blog-10.jpg" alt="" loading="lazy" />
+                  </div>
+
+                  <%- include("./partials/blog-card-content.ejs") %>
+                </article>
+              </li>
+
+              <!-- Blog Card 10 -->
+              <li>
+                <article class="card">
+                  <div class="inner-img">
+                    <img src="./images/blog-11.jpg" alt="" loading="lazy" />
+                  </div>
+
+                  <%- include("./partials/blog-card-content.ejs") %>
+                </article>
+              </li>
+
+              <!-- Blog Card 11 -->
+              <li>
+                <article class="card">
+                  <div class="inner-img">
+                    <img src="./images/blog-12.jpg" alt="" loading="lazy" />
+                  </div>
+
+                  <%- include("./partials/blog-card-content.ejs") %>
+                </article>
+              </li>
+
+              <!-- Blog Card 12 -->
+              <li>
+                <article class="card">
+                  <div class="inner-img">
+                    <img src="./images/blog-13.jpg" alt="" loading="lazy" />
+                  </div>
+
+                  <%- include("./partials/blog-card-content.ejs") %>
+                </article>
+              </li>
+            </ul>
+
+            <!-- Pagination -->
+            <nav class="pagination">
+              <ul>
+                <li>
+                  <a href="#" class="active">1</a>
+                </li>
+                <li><a href="#">2</a></li>
+                <li><a href="#">3</a></li>
+                <li><a href="#">4</a></li>
+                <li><a href="#">5</a></li>
+              </ul>
+            </nav>
+          </div>
+        </section>
+        <!-- End Section More Posts -->
+      </main>
+
+      <!-- Start Footer -->
+      <%- include("./partials/footer.ejs") %>
+      <!-- End Footer -->
+    </div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
