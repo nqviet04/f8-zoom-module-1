@@ -1,0 +1,57 @@
+@use "../abstracts";
+
+.section-error {
+  display: flex;
+  align-items: center;
+  min-height: 100vh;
+  padding: 0;
+
+  .error-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5.4rem;
+  }
+
+  .error-picture {
+    width: 100%;
+    max-width: 48.5rem;
+
+    img {
+      display: block;
+      width: 100%;
+      max-width: 60vh;
+      height: auto;
+      margin: 0 auto;
+    }
+  }
+
+  .error-actions {
+    .btn {
+      display: inline-block;
+      padding: 1.5rem 3.6rem;
+      border-radius: 1rem;
+      font-weight: 600;
+      text-decoration: none;
+
+      &:hover,
+      &:focus-visible {
+        background: var(--dark-color);
+        color: white;
+      }
+    }
+  }
+
+  @include abstracts.make-media-query(sm) {
+    .error-content {
+      gap: 3rem;
+    }
+
+    .error-actions {
+      .btn {
+        padding: 1.2rem 2.4rem;
+        font-size: 1.6rem;
+      }
+    }
+  }
+}

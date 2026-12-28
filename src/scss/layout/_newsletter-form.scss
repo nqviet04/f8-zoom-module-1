@@ -1,0 +1,36 @@
+@use "../abstracts";
+
+/* Start Newsletter Form */
+.newsletter-form {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+
+  input {
+    width: 100%;
+    max-width: 40rem;
+    min-width: 0;
+    height: 6rem;
+    padding: 1.6rem;
+    border: 0;
+    font: inherit;
+    line-height: 2.8rem;
+
+    &:focus {
+      outline: 0.2rem solid var(--secondary-color);
+      outline-offset: 0.1rem;
+    }
+  }
+
+  .btn {
+    flex-shrink: 0;
+  }
+
+  @include abstracts.make-media-query(sm) {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.6rem;
+  }
+}
+/* End Newsletter Form */

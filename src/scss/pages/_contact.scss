@@ -1,0 +1,98 @@
+@use "../abstracts";
+
+.section-contact {
+  .contact-heading {
+    max-width: 65rem;
+    margin-bottom: 7rem;
+
+    .sub-title {
+      font-family: inherit;
+      margin-bottom: 1.2rem;
+    }
+
+    .title {
+      margin-bottom: 2rem;
+    }
+
+    .desc {
+      max-width: 55rem;
+      font-size: 1.6rem;
+      line-height: 2.8rem;
+      margin-bottom: 0;
+    }
+  }
+
+  .contact-fields {
+    row-gap: 2.4rem;
+
+    input,
+    textarea {
+      display: block;
+      width: 100%;
+      padding: 2rem 3rem;
+      border: 0;
+      background: var(--input-color);
+      color: var(--dark-color);
+      font-family: inherit;
+      font-size: 1.4rem;
+      line-height: 2rem;
+      outline: 0.2rem solid transparent;
+      outline-offset: 0.2rem;
+      transition: outline-color 0.2s ease;
+
+      &::placeholder {
+        color: var(--grey-color);
+        opacity: 1;
+      }
+
+      &:focus {
+        outline-color: var(--secondary-color);
+      }
+    }
+
+    textarea {
+      min-height: 15rem;
+    }
+  }
+
+  .contact-actions {
+    margin-top: 4rem;
+
+    .btn {
+      padding: 1.6rem 3rem;
+      border-radius: 3.1rem;
+      background: var(--dark-color);
+      font-size: 1.6rem;
+      font-weight: 600;
+
+      &:hover,
+      &:focus-visible {
+        background: var(--secondary-color);
+        color: white;
+      }
+    }
+  }
+
+  @include abstracts.make-media-query(sm) {
+    padding: 6rem 0;
+
+    .contact-heading {
+      margin-bottom: 4rem;
+    }
+
+    .contact-fields {
+      row-gap: 1.6rem;
+
+      input,
+      textarea {
+        padding: 1.6rem;
+        font-size: 1.6rem;
+        line-height: 2.4rem;
+      }
+    }
+
+    .contact-actions {
+      margin-top: 2.4rem;
+    }
+  }
+}

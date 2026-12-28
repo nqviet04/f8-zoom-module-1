@@ -88,23 +88,6 @@
         color: var(--yellow-color);
       }
     }
-
-    .newsletter-form {
-      display: flex;
-      justify-content: center;
-      gap: 2rem;
-      margin-bottom: 2rem;
-
-      input {
-        width: 100%;
-        max-width: 40rem;
-        min-width: 0;
-        padding: 1.6rem;
-        border: 0;
-        font: inherit;
-        line-height: 2.8rem;
-      }
-    }
   }
 }
 

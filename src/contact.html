@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - Law Firm</title>
+    <%- include("./partials/head.ejs") %>
+  </head>
+  <body>
+    <div class="wrapper">
+      <!-- Start Header -->
+      <%- include("./partials/header.ejs") %>
+      <!-- End Header -->
+
+      <!-- Start Main -->
+      <main>
+        <!-- Start Section Contact -->
+        <section class="section-contact">
+          <div class="container">
+            <!-- Contact Heading -->
+            <div class="row">
+              <div class="col-7 col-md-12">
+                <div class="contact-heading">
+                  <p class="sub-title">Contact us</p>
+
+                  <h1 class="title">We Are Always Ready To Hear For You.</h1>
+
+                  <p class="desc">
+                    The right move at the right time saves your investment. Live
+                    the dream of expanding your business.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Contact Form -->
+            <form class="contact-form" method="post">
+              <!-- Contact Fields -->
+              <div class="row contact-fields">
+                <!-- Name -->
+                <div class="col-6 col-sm-12">
+                  <input
+                    type="text"
+                    name="name"
+                    placeholder="Enter your name"
+                    autocomplete="off"
+                    required
+                  />
+                </div>
+
+                <!-- Company -->
+                <div class="col-6 col-sm-12">
+                  <input
+                    type="text"
+                    name="company"
+                    placeholder="Company (optional)"
+                    autocomplete="off"
+                  />
+                </div>
+
+                <!-- Email -->
+                <div class="col-6 col-sm-12">
+                  <input
+                    type="email"
+                    name="email"
+                    placeholder="Your email"
+                    autocomplete="off"
+                    required
+                  />
+                </div>
+
+                <!-- Phone -->
+                <div class="col-6 col-sm-12">
+                  <input
+                    type="tel"
+                    name="phone"
+                    placeholder="Phone number"
+                    autocomplete="off"
+                    required
+                  />
+                </div>
+
+                <!-- Message -->
+                <div class="col-12">
+                  <textarea
+                    name="message"
+                    placeholder="Tell us about yourself"
+                    rows="6"
+                    required
+                  ></textarea>
+                </div>
+              </div>
+
+              <!-- Contact Actions -->
+              <div class="contact-actions">
+                <button type="submit" class="btn">Contact us</button>
+              </div>
+            </form>
+          </div>
+        </section>
+        <!-- End Section Contact -->
+      </main>
+      <!-- End Main -->
+
+      <!-- Start Footer -->
+      <%- include("./partials/footer.ejs") %>
+      <!-- End Footer -->
+    </div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

@@ -6,7 +6,6 @@
 
   .footer-head {
     padding-bottom: 5rem;
-    border-bottom: 1px solid #313d39;
 
     .row-footer {
       .title {
@@ -39,6 +38,10 @@
   }
 
   .footer-bottom {
+    .container {
+      border-top: 1px solid #313d39;
+    }
+
     .inner-bottom {
       display: flex;
       justify-content: space-between;
